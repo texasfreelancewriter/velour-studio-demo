@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --ivory: #FAF7F3;
+  --linen: #F0E8DE;
+  --espresso: #1E1710;
+  --taupe: #7A6451;
+  --gold: #B8956A;
+  --gold-light: #D4B89A;
+  --stone: #9E8E80;
+}
+
+@theme inline {
+  --color-ivory: var(--ivory);
+  --color-linen: var(--linen);
+  --color-espresso: var(--espresso);
+  --color-taupe: var(--taupe);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-stone: var(--stone);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--espresso);
+}
